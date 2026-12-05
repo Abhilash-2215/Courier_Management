@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f2f5f9; color: #222; }
+header { background: #1f3a5f; color: #fff; padding: 14px 24px; }
+header h1 { margin: 0; font-size: 22px; }
+main { max-width: 1200px; margin: 20px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 8px; padding: 18px 20px; margin-bottom: 20px; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+h2 { margin-top: 0; font-size: 18px; color: #1f3a5f; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.full { grid-column: 1 / -1; }
+label { display: flex; flex-direction: column; font-size: 13px; font-weight: bold; gap: 4px; }
+input, select, textarea { padding: 8px; border: 1px solid #c5cdd8; border-radius: 4px; font-size: 14px; font-family: inherit; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #8fb3e6; }
+.actions { margin-top: 14px; display: flex; gap: 10px; }
+.btn { padding: 8px 16px; border: 1px solid #b6c0cd; background: #eef1f5; border-radius: 4px; cursor: pointer; font-size: 14px; }
+.btn.primary { background: #1f6feb; color: #fff; border-color: #1f6feb; }
+.btn.small { padding: 4px 10px; font-size: 12px; }
+.btn.edit { background: #f0ad4e; border-color: #f0ad4e; color: #fff; }
+.btn.del { background: #d9534f; border-color: #d9534f; color: #fff; }
+.message { margin-top: 12px; padding: 10px; border-radius: 4px; font-size: 14px; }
+.message.ok { background: #dff3e4; color: #1d6b34; }
+.message.err { background: #fbe3e3; color: #a12626; }
+.list-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.list-head input { width: 320px; max-width: 100%; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 9px 8px; border-bottom: 1px solid #e3e8ef; text-align: left; vertical-align: top; }
+th { background: #eaf0f8; color: #1f3a5f; white-space: nowrap; }
+td.actions-cell { white-space: nowrap; }
+.badge { padding: 3px 8px; border-radius: 10px; font-size: 12px; background: #e0e6ee; white-space: nowrap; }
+.badge.Delivered { background: #d3f0dc; color: #1d6b34; }
+.badge.Booked { background: #dbe8fb; color: #1b4f9c; }
+.badge.In\ Transit, .badge.Out\ for\ Delivery { background: #fff0cf; color: #8a5a00; }
+.badge.Cancelled { background: #fbe3e3; color: #a12626; }
+.empty { text-align: center; color: #777; }
